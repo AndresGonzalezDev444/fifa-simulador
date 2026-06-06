@@ -1,0 +1,448 @@
+{
+  "grupos": [
+    {
+      "grupo": "A",
+      "selecciones": [
+        {
+          "seleccion": "Mexico",
+          "jugadores": [
+            "Edson Álvarez",
+            "Santiago Giménez",
+            "Raúl Jiménez"
+          ]
+        },
+        {
+          "seleccion": "Sudafrica",
+          "jugadores": [
+            "Ronwen Williams",
+            "Percy Tau",
+            "Teboho Mokoena"
+          ]
+        },
+        {
+          "seleccion": "Corea del Sur",
+          "jugadores": [
+            "Son Heung-min",
+            "Kim Min-jae",
+            "Lee Kang-in"
+          ]
+        },
+        {
+          "seleccion": "Rep. Checa",
+          "jugadores": [
+            "Tomáš Souček",
+            "Patrik Schick",
+            "Václav Černý"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "B",
+      "selecciones": [
+        {
+          "seleccion": "Canada",
+          "jugadores": [
+            "Alphonso Davies",
+            "Jonathan David",
+            "Stephen Eustáquio"
+          ]
+        },
+        {
+          "seleccion": "Bosnia y Herzegovina",
+          "jugadores": [
+            "Edin Džeko",
+            "Amar Dedić",
+            "Sead Kolašinac"
+          ]
+        },
+        {
+          "seleccion": "Qatar",
+          "jugadores": [
+            "Akram Afif",
+            "Almoez Ali",
+            "Boualem Khoukhi"
+          ]
+        },
+        {
+          "seleccion": "Suiza",
+          "jugadores": [
+            "Granit Xhaka",
+            "Manuel Akanji",
+            "Breel Embolo"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "C",
+      "selecciones": [
+        {
+          "seleccion": "Brasil",
+          "jugadores": [
+            "Vinícius Júnior",
+            "Rodrygo",
+            "Marquinhos"
+          ]
+        },
+        {
+          "seleccion": "Marruecos",
+          "jugadores": [
+            "Achraf Hakimi",
+            "Yassine Bounou",
+            "Brahim Díaz"
+          ]
+        },
+        {
+          "seleccion": "Haiti",
+          "jugadores": [
+            "Duckens Nazon",
+            "Frantzdy Pierrot",
+            "Danley Jean Jacques"
+          ]
+        },
+        {
+          "seleccion": "Escocia",
+          "jugadores": [
+            "Andrew Robertson",
+            "Scott McTominay",
+            "John McGinn"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "D",
+      "selecciones": [
+        {
+          "seleccion": "Estados Unidos",
+          "jugadores": [
+            "Christian Pulisic",
+            "Weston McKennie",
+            "Tyler Adams"
+          ]
+        },
+        {
+          "seleccion": "Paraguay",
+          "jugadores": [
+            "Miguel Almirón",
+            "Gustavo Gómez",
+            "Julio Enciso"
+          ]
+        },
+        {
+          "seleccion": "Australia",
+          "jugadores": [
+            "Mat Ryan",
+            "Harry Souttar",
+            "Jackson Irvine"
+          ]
+        },
+        {
+          "seleccion": "Turquia",
+          "jugadores": [
+            "Hakan Çalhanoğlu",
+            "Arda Güler",
+            "Kenan Yıldız"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "E",
+      "selecciones": [
+        {
+          "seleccion": "Alemania",
+          "jugadores": [
+            "Jamal Musiala",
+            "Florian Wirtz",
+            "Antonio Rüdiger"
+          ]
+        },
+        {
+          "seleccion": "Curazao",
+          "jugadores": [
+            "Leandro Bacuna",
+            "Juninho Bacuna",
+            "Eloy Room"
+          ]
+        },
+        {
+          "seleccion": "Costa de Marfil",
+          "jugadores": [
+            "Franck Kessié",
+            "Sébastien Haller",
+            "Wilfried Singo"
+          ]
+        },
+        {
+          "seleccion": "Ecuador",
+          "jugadores": [
+            "Moisés Caicedo",
+            "Piero Hincapié",
+            "Enner Valencia"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "F",
+      "selecciones": [
+        {
+          "seleccion": "Paises Bajos",
+          "jugadores": [
+            "Virgil van Dijk",
+            "Frenkie de Jong",
+            "Xavi Simons"
+          ]
+        },
+        {
+          "seleccion": "Japon",
+          "jugadores": [
+            "Takefusa Kubo",
+            "Kaoru Mitoma",
+            "Wataru Endo"
+          ]
+        },
+        {
+          "seleccion": "Suecia",
+          "jugadores": [
+            "Alexander Isak",
+            "Viktor Gyökeres",
+            "Dejan Kulusevski"
+          ]
+        },
+        {
+          "seleccion": "Tunez",
+          "jugadores": [
+            "Hannibal Mejbri",
+            "Youssef Msakni",
+            "Montassar Talbi"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "G",
+      "selecciones": [
+        {
+          "seleccion": "Belgica",
+          "jugadores": [
+            "Kevin De Bruyne",
+            "Jérémy Doku",
+            "Thibaut Courtois"
+          ]
+        },
+        {
+          "seleccion": "Egipto",
+          "jugadores": [
+            "Mohamed Salah",
+            "Omar Marmoush",
+            "Mahmoud Trezeguet"
+          ]
+        },
+        {
+          "seleccion": "Iran",
+          "jugadores": [
+            "Mehdi Taremi",
+            "Sardar Azmoun",
+            "Alireza Jahanbakhsh"
+          ]
+        },
+        {
+          "seleccion": "Nueva Zelanda",
+          "jugadores": [
+            "Chris Wood",
+            "Liberato Cacace",
+            "Joe Bell"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "H",
+      "selecciones": [
+        {
+          "seleccion": "España",
+          "jugadores": [
+            "Lamine Yamal",
+            "Rodri",
+            "Nico Williams"
+          ]
+        },
+        {
+          "seleccion": "Cabo Verde",
+          "jugadores": [
+            "Ryan Mendes",
+            "Bebé",
+            "Vozinha"
+          ]
+        },
+        {
+          "seleccion": "Arabia Saudita",
+          "jugadores": [
+            "Salem Al-Dawsari",
+            "Saud Abdulhamid",
+            "Firas Al-Buraikan"
+          ]
+        },
+        {
+          "seleccion": "Uruguay",
+          "jugadores": [
+            "Federico Valverde",
+            "Darwin Núñez",
+            "Ronald Araújo"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "I",
+      "selecciones": [
+        {
+          "seleccion": "Francia",
+          "jugadores": [
+            "Kylian Mbappé",
+            "Aurélien Tchouaméni",
+            "William Saliba"
+          ]
+        },
+        {
+          "seleccion": "Senegal",
+          "jugadores": [
+            "Sadio Mané",
+            "Kalidou Koulibaly",
+            "Édouard Mendy"
+          ]
+        },
+        {
+          "seleccion": "Irak",
+          "jugadores": [
+            "Aymen Hussein",
+            "Zidane Iqbal",
+            "Ali Jasim"
+          ]
+        },
+        {
+          "seleccion": "Noruega",
+          "jugadores": [
+            "Erling Haaland",
+            "Martin Ødegaard",
+            "Alexander Sørloth"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "J",
+      "selecciones": [
+        {
+          "seleccion": "Argentina",
+          "jugadores": [
+            "Lionel Messi",
+            "Julián Álvarez",
+            "Emiliano Martínez"
+          ]
+        },
+        {
+          "seleccion": "Argelia",
+          "jugadores": [
+            "Riyad Mahrez",
+            "Aïssa Mandi",
+            "Houssem Aouar"
+          ]
+        },
+        {
+          "seleccion": "Austria",
+          "jugadores": [
+            "David Alaba",
+            "Marcel Sabitzer",
+            "Michael Gregoritsch"
+          ]
+        },
+        {
+          "seleccion": "Jordania",
+          "jugadores": [
+            "Musa Al-Taamari",
+            "Yazan Al-Naimat",
+            "Yazeed Abulaila"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "K",
+      "selecciones": [
+        {
+          "seleccion": "Portugal",
+          "jugadores": [
+            "Cristiano Ronaldo",
+            "Bruno Fernandes",
+            "Bernardo Silva"
+          ]
+        },
+        {
+          "seleccion": "RD de Congo",
+          "jugadores": [
+            "Chancel Mbemba",
+            "Yoane Wissa",
+            "Arthur Masuaku"
+          ]
+        },
+        {
+          "seleccion": "Uzbekistan",
+          "jugadores": [
+            "Eldor Shomurodov",
+            "Abbosbek Fayzullaev",
+            "Igor Sergeev"
+          ]
+        },
+        {
+          "seleccion": "Colombia",
+          "jugadores": [
+            "Luis Díaz",
+            "James Rodríguez",
+            "Jhon Córdoba"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "L",
+      "selecciones": [
+        {
+          "seleccion": "Inglaterra",
+          "jugadores": [
+            "Harry Kane",
+            "Jude Bellingham",
+            "Phil Foden"
+          ]
+        },
+        {
+          "seleccion": "Croacia",
+          "jugadores": [
+            "Luka Modrić",
+            "Joško Gvardiol",
+            "Andrej Kramarić"
+          ]
+        },
+        {
+          "seleccion": "Ghana",
+          "jugadores": [
+            "Mohammed Kudus",
+            "Thomas Partey",
+            "Inaki Williams"
+          ]
+        },
+        {
+          "seleccion": "Panama",
+          "jugadores": [
+            "Adalberto Carrasquilla",
+            "José Luis Rodríguez",
+            "Michael Murillo"
+          ]
+        }
+      ]
+    }
+  ]
+}
